@@ -1,5 +1,7 @@
 # Claude Project Context — vista-fm-browser
 
+> ⚠️ **ARCHIVED 2026-07-04** — see README banner; superseded by vista-meta (VEHU container) + m-test-engine. Read-only.
+
 ## What this project is
 A FileMan browser for inspecting and analyzing all FileMan data in a VistA server instance.
 Connects to the VEHU Docker container (yottadb/octo-vehu — built nightly by YottaDB Inc.) running YottaDB.

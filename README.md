@@ -1,5 +1,7 @@
 # vista-fm-browser
 
+> ⚠️ **ARCHIVED 2026-07-04** (dormant since May 2026). Early PoC — the VEHU container role now lives in **vista-meta** (`make build/run`), the engine runtime in **m-test-engine** (`m engine`), and FileMan browsing consolidates in the VistA-Copilot navigator org. Read-only; no further development.
+
 > Project folder is `vehu-docker-dev/` for historical reasons; the package and
 > CLI are named `vista-fm-browser`.
 
